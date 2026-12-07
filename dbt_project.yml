@@ -1,0 +1,21 @@
+name: kev_epss
+version: "1.0.0"
+config-version: 2
+profile: kev_epss
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target"]
+
+vars:
+  # EPSS thresholds compared in the marts
+  epss_high: 0.1
+  percentile_high: 0.95
+
+models:
+  kev_epss:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

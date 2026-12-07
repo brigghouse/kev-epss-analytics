@@ -1,0 +1,30 @@
+version: 2
+
+sources:
+  - name: extract
+    description: Small extracts written by pipeline/extract.py and committed to the repo.
+    tables:
+      - name: kev
+        description: CISA Known Exploited Vulnerabilities catalogue (CC0-1.0).
+        meta:
+          external_location: "read_csv('data/extract/kev.csv', header=true, all_varchar=true)"
+      - name: nvd
+        description: NVD publish date, CVSS v3.x base score and CWEs for each KEV CVE.
+        meta:
+          external_location: "read_csv('data/extract/nvd.csv', header=true, all_varchar=true)"
+      - name: epss_kev
+        description: Weekly EPSS scores (every Monday) for the KEV CVEs.
+        meta:
+          external_location: "read_parquet('data/extract/epss_kev.parquet')"
+      - name: epss_totals
+        description: Per weekly EPSS snapshot, how many CVEs sit above each threshold.
+        meta:
+          external_location: "read_csv('data/extract/epss_totals.csv', header=true)"
+      - name: epss_day_before
+        description: EPSS score of each KEV CVE in the last daily file 1-3 days before its listing. No row = not scored yet.
+        meta:
+          external_location: "read_csv('data/extract/epss_day_before.csv', header=true)"
+      - name: epss_day_before_files
+        description: Which daily EPSS file was used for each KEV entry (present for every listing after 2023-04-04).
+        meta:
+          external_location: "read_csv('data/extract/epss_day_before_files.csv', header=true)"

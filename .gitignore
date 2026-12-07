@@ -1,0 +1,7 @@
+data/raw/
+data/tmp_snapshot.csv
+target/
+logs/
+__pycache__/
+*.pyc
+.user.yml

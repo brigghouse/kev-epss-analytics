@@ -1,0 +1,7 @@
+kev_epss:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "target/kev_epss.duckdb"
+      threads: 2

@@ -1,0 +1,172 @@
+{
+ "kev_catalogue_version": "2026.12.04",
+ "signal_by_age": [
+  {
+   "age_at_listing": "0-30 days",
+   "kev_entries": 512,
+   "share_not_scored_yet": 0.4785,
+   "share_epss_high": 0.043,
+   "share_percentile_high": 0.0352,
+   "share_cvss_critical": 0.418,
+   "share_cvss_high_or_critical": 0.877,
+   "share_epss_high_or_cvss_critical": 0.4258,
+   "median_lead_days_epss_high": 7.0,
+   "median_epss_before_if_scored": 0.0015
+  },
+  {
+   "age_at_listing": "31-365 days",
+   "kev_entries": 203,
+   "share_not_scored_yet": 0.0,
+   "share_epss_high": 0.266,
+   "share_percentile_high": 0.2217,
+   "share_cvss_critical": 0.4581,
+   "share_cvss_high_or_critical": 0.8571,
+   "share_epss_high_or_cvss_critical": 0.532,
+   "median_lead_days_epss_high": 58.0,
+   "median_epss_before_if_scored": 0.0046
+  },
+  {
+   "age_at_listing": "over 1 year",
+   "kev_entries": 195,
+   "share_not_scored_yet": 0.0,
+   "share_epss_high": 0.4667,
+   "share_percentile_high": 0.4513,
+   "share_cvss_critical": 0.3282,
+   "share_cvss_high_or_critical": 0.8974,
+   "share_epss_high_or_cvss_critical": 0.6051,
+   "median_lead_days_epss_high": 527.0,
+   "median_epss_before_if_scored": 0.0567
+  },
+  {
+   "age_at_listing": "all",
+   "kev_entries": 910,
+   "share_not_scored_yet": 0.2692,
+   "share_epss_high": 0.1835,
+   "share_percentile_high": 0.1659,
+   "share_cvss_critical": 0.4077,
+   "share_cvss_high_or_critical": 0.8769,
+   "share_epss_high_or_cvss_critical": 0.4879,
+   "median_lead_days_epss_high": 196.0,
+   "median_epss_before_if_scored": 0.0043
+  }
+ ],
+ "signal_by_epss_model": [
+  {
+   "epss_model_before": "v2023.03.01",
+   "kev_entries": 284,
+   "share_epss_high": 0.2148,
+   "share_percentile_high": 0.2077,
+   "share_cvss_critical": 0.4331,
+   "first_listing": "2023-04-07",
+   "last_listing": "2025-03-13"
+  },
+  {
+   "epss_model_before": "v2025.03.14",
+   "kev_entries": 243,
+   "share_epss_high": 0.3374,
+   "share_percentile_high": 0.2798,
+   "share_cvss_critical": 0.4115,
+   "first_listing": "2025-03-18",
+   "last_listing": "2026-06-15"
+  },
+  {
+   "epss_model_before": "v2026.06.15",
+   "kev_entries": 138,
+   "share_epss_high": 0.1739,
+   "share_percentile_high": 0.1739,
+   "share_cvss_critical": 0.5362,
+   "first_listing": "2026-06-16",
+   "last_listing": "2026-12-04"
+  }
+ ],
+ "weekly_workload": [
+  {
+   "model_version": "v2023.03.01",
+   "weekly_snapshots": 102,
+   "first_snapshot": "2023-04-03",
+   "last_snapshot": "2025-03-10",
+   "avg_cves_scored": 237221.0,
+   "avg_cves_epss_high": 12759.0,
+   "avg_cves_epss_ge_0_5": 6211.0,
+   "avg_cves_top_5pct": 11864.0
+  },
+  {
+   "model_version": "v2025.03.14",
+   "weekly_snapshots": 65,
+   "first_snapshot": "2025-03-17",
+   "last_snapshot": "2026-06-08",
+   "avg_cves_scored": 301073.0,
+   "avg_cves_epss_high": 21698.0,
+   "avg_cves_epss_ge_0_5": 6858.0,
+   "avg_cves_top_5pct": 15058.0
+  },
+  {
+   "model_version": "v2026.06.15",
+   "weekly_snapshots": 25,
+   "first_snapshot": "2026-06-15",
+   "last_snapshot": "2026-11-30",
+   "avg_cves_scored": 372496.0,
+   "avg_cves_epss_high": 17217.0,
+   "avg_cves_epss_ge_0_5": 4282.0,
+   "avg_cves_top_5pct": 18629.0
+  }
+ ],
+ "by_year": [
+  {
+   "year": 2023,
+   "kev_entries": 149,
+   "share_not_scored_yet": 0.302,
+   "share_epss_high": 0.1731,
+   "share_cvss_critical": 0.302
+  },
+  {
+   "year": 2024,
+   "kev_entries": 186,
+   "share_not_scored_yet": 0.2688,
+   "share_epss_high": 0.2794,
+   "share_cvss_critical": 0.4194
+  },
+  {
+   "year": 2025,
+   "kev_entries": 245,
+   "share_not_scored_yet": 0.249,
+   "share_epss_high": 0.288,
+   "share_cvss_critical": 0.3959
+  },
+  {
+   "year": 2026,
+   "kev_entries": 330,
+   "share_not_scored_yet": 0.2697,
+   "share_epss_high": 0.2407,
+   "share_cvss_critical": 0.4576
+  }
+ ],
+ "ransomware": {
+  "kev_entries": 132,
+  "share_epss_high": 0.2474,
+  "share_cvss_critical": 0.6061
+ },
+ "lead_days_epss_high": [
+  {
+   "age_at_listing": "0-30 days",
+   "n": 15,
+   "p25": 2.5,
+   "median": 7.0,
+   "p75": 14.0
+  },
+  {
+   "age_at_listing": "31-365 days",
+   "n": 60,
+   "p25": 29.0,
+   "median": 58.0,
+   "p75": 142.25
+  },
+  {
+   "age_at_listing": "over 1 year",
+   "n": 97,
+   "p25": 266.0,
+   "median": 527.0,
+   "p75": 913.0
+  }
+ ]
+}
